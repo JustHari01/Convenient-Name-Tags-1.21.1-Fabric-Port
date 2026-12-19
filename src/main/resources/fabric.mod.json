@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "convenientnametags",
+  "version": "${version}",
+  "name": "Convenient Name Tags",
+  "description": "Lets you right click Name Tags in the air to change their name!",
+  "authors": [
+    "Mim1q"
+  ],
+  "contact": {},
+  "license": "Apache-2.0",
+  "icon": "assets/convenientnametags/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.github.mim1q.convenientnametags.ConvenientNameTags"
+    ]
+  },
+  "mixins": [
+    "convenientnametags.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "owo": ">=0.12.15"
+  }
+}

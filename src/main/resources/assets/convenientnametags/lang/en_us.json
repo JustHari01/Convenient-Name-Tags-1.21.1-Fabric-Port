@@ -1,0 +1,12 @@
+{
+  "gui.convenientnametags.title": "Rename Name Tag",
+  "gui.convenientnametags.experience_required": "Rename Cost: %d",
+  "gui.convenientnametags.not_enough_experience": "Not Enough Experience",
+  "gui.convenientnametags.apply": "✔",
+  "gui.convenientnametags.clear": "_",
+  "gui.convenientnametags.cancel": "x",
+  "gui.convenientnametags.apply.tooltip": "Apply",
+  "gui.convenientnametags.clear.tooltip": "Clear",
+  "gui.convenientnametags.cancel.tooltip": "Cancel",
+  "message.convenientnametags.denylisted": "You tried to use a disallowed name"
+}

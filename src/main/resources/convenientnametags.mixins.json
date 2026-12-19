@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.github.mim1q.convenientnametags.mixin",
+  "mixins": [
+    "ArmorStandMixin",
+    "CancelInteractMobMixin",
+    "LivingEntityMixin",
+    "ShearsItemMixin",
+    "NameTagItemMixin"
+  ],
+  "client": [
+    "client.NameTagUseMixin"
+  ],
+  "server": [],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

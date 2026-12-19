@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " IS",
+    " PI",
+    "P  "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_nugget"
+    },
+    "P": {
+      "item": "minecraft:paper"
+    },
+    "S": {
+      "item": "minecraft:string"
+    }
+  },
+  "result": {
+    "id": "minecraft:name_tag",
+    "count": 1
+  },
+  "fabric:load_conditions": [
+    {
+      "condition": "convenientnametags:name_tag_recipe_enabled"
+    }
+  ]
+}
